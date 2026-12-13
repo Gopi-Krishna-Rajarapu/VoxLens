@@ -1,10 +1,10 @@
-streamlit>=1.40              # web UI (needs >=1.40 for st.write_stream and st.audio autoplay)
-langchain                    # LLM framework (message format + streaming interface)
-langchain-google-genai       # Gemini integration for LangChain
-python-dotenv                # load API keys from .env
-speechrecognition            # speech to text (voice input)
-pyttsx3                      # offline text to speech (English fallback)
-pyaudio                      # microphone access for speechrecognition
-pymongo[srv]                 # MongoDB / Atlas (srv extra for mongodb+srv:// URIs)
-sarvamai                     # Sarvam AI: Indian-language text to speech + translation
-pywin32; sys_platform == "win32"   # COM support for pyttsx3 on Windows
+streamlit>=1.40
+langchain
+langchain-google-genai
+python-dotenv
+speechrecognition
+pyttsx3
+pyaudio; sys_platform != "linux"
+pymongo[srv]
+sarvamai
+pywin32; sys_platform == "win32"
